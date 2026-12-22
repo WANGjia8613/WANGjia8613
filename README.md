@@ -10,6 +10,9 @@
   <img src="https://img.shields.io/badge/Xiangtan_University-0f172a?style=flat-square&logo=academia&logoColor=8b5cf6" alt="Xiangtan University" />
   <img src="https://img.shields.io/badge/AI--Assisted_Builder-1e293b?style=flat-square&logo=openai&logoColor=38bdf8" alt="AI-Assisted Builder" />
   <img src="https://img.shields.io/badge/HomeLab_%26_fnOS-1e293b?style=flat-square&logo=docker&logoColor=60a5fa" alt="HomeLab" />
+  <a href="mailto:202605120410@smail.xtu.edu.cn">
+    <img src="https://img.shields.io/badge/Email-202605120410%40smail.xtu.edu.cn-3b82f6?style=flat-square&logo=maildotru&logoColor=white" alt="Email" />
+  </a>
   <img src="https://komarev.com/ghpvc/?username=WANGjia8613&color=6366f1&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
@@ -23,6 +26,7 @@
 - 🤖 **AI 辅助实践派开发者**：习惯结合各类 AI 工具进行高效开发，大多数项目都源于日常学习、生活与自托管场景中的真实需求
 - 🖥️ **热衷领域**：HomeLab / 飞牛 fnOS / Docker 自托管服务、AI Agent & MCP 工具链、Windows 原生桌面端与全栈小工具
 - 🔧 **持续折腾中**：把繁琐的日常流程自动化，做出自己每天都会真正用上的软件
+- 📫 **联系我**：[202605120410@smail.xtu.edu.cn](mailto:202605120410@smail.xtu.edu.cn)
 
 ---
 
@@ -97,7 +101,6 @@
   </picture>
 </p>
 
-<!-- 🐍 Contribution Snake（待添加 .github/workflows/snake.yml 并运行一次 Action 后取消注释即可显示）
 ---
 
 ### 🐍 Contribution Snake
@@ -109,7 +112,6 @@
     <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/WANGjia8613/WANGjia8613/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
--->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,55:3b82f6,100:0f172a&height=100&section=footer" width="100%" alt="Footer Banner" />
