@@ -67,8 +67,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,cs,rust,dotnet,fastapi,react,nodejs,docker,cloudflare,git,github,vscode&perline=7&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,cs,rust,dotnet,fastapi,react,nodejs,docker,cloudflare,git,github,vscode&perline=7&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Ccs%2Crust%2Cdotnet%2Cfastapi%2Creact%2Cnodejs%2Cdocker%2Ccloudflare%2Cgit%2Cgithub%2Cvscode&perline=7&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Ccs%2Crust%2Cdotnet%2Cfastapi%2Creact%2Cnodejs%2Cdocker%2Ccloudflare%2Cgit%2Cgithub%2Cvscode&perline=7&theme=light" />
     <img src="https://skillicons.dev/icons?i=ts,js,py,cs,rust,dotnet,fastapi,react,nodejs,docker,cloudflare,git,github,vscode&perline=7&theme=dark" alt="Tech Stack" />
   </picture>
 </p>
