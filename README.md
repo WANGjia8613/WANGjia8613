@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:3b82f6,100:8b5cf6&height=210&section=header&text=Jiayi%20Wang&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=AI-Assisted%20Builder%20%C2%B7%20HomeLab%20%26%20Practical%20Tools&descAlignY=63&descSize=17&animation=fadeIn" width="100%" alt="Jiayi Wang Header Banner" />
+  <img src="./assets/header.svg" width="100%" alt="Jiayi Wang Header Banner" />
 </p>
 
 <p align="center">
@@ -10,9 +10,7 @@
   <img src="https://img.shields.io/badge/Xiangtan_University-0f172a?style=flat-square&logo=academia&logoColor=8b5cf6" alt="Xiangtan University" />
   <img src="https://img.shields.io/badge/AI--Assisted_Builder-1e293b?style=flat-square&logo=openai&logoColor=38bdf8" alt="AI-Assisted Builder" />
   <img src="https://img.shields.io/badge/HomeLab_%26_fnOS-1e293b?style=flat-square&logo=docker&logoColor=60a5fa" alt="HomeLab" />
-  <a href="mailto:202605120410@smail.xtu.edu.cn">
-    <img src="https://img.shields.io/badge/Email-202605120410%40smail.xtu.edu.cn-3b82f6?style=flat-square&logo=maildotru&logoColor=white" alt="Email" />
-  </a>
+  <a href="mailto:202605120410@smail.xtu.edu.cn"><img src="https://img.shields.io/badge/Email-202605120410%40smail.xtu.edu.cn-3b82f6?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=WANGjia8613&color=6366f1&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
@@ -114,5 +112,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,55:3b82f6,100:0f172a&height=100&section=footer" width="100%" alt="Footer Banner" />
+  <img src="./assets/footer.svg" width="100%" alt="Footer Banner" />
 </p>
